@@ -1,4 +1,9 @@
-# vendee-globe-api
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# WORKSHOP VENDEE GLOBE: BUILD YOUR ASYNC API & LIVE DASHBOARD - 2025/06/23
 
 **Vendée Globe API** is a FastAPI-based RESTful API that provides race data and information about skippers and boats.  
 This project is designed to track race progress, update batch data dynamically, and serve static boat/skipper details.
